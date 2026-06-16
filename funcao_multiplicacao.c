@@ -1,4 +1,4 @@
-#include "funcao_multi.h"
+#include "funcao_multiplicacao.h"
 
 int multiplicar(int num1, int num2)
 {
